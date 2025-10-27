@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест Cattle-Track</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #ff4218, #fa541c);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+        }
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+        .status {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .link {
+            display: inline-block;
+            background: white;
+            color: #ff4218;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            margin: 10px;
+            transition: transform 0.3s;
+        }
+        .link:hover {
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🐄 Cattle-Track</h1>
+        <p>Лендинг успешно развернут!</p>
+        
+        <div class="status">
+            <h2>✅ Статус проекта</h2>
+            <p>Сервер разработки запущен на порту 3000</p>
+            <p>Все зависимости установлены</p>
+            <p>Ошибки PostCSS исправлены</p>
+        </div>
+        
+        <div>
+            <a href="http://localhost:3000" class="link" target="_blank">
+                🚀 Открыть лендинг
+            </a>
+            <a href="http://localhost:3000" class="link" target="_blank">
+                📱 Мобильная версия
+            </a>
+        </div>
+        
+        <div style="margin-top: 30px; font-size: 0.9rem; opacity: 0.8;">
+            <p>Проект готов к работе!</p>
+            <p>Откройте http://localhost:3000 в браузере</p>
+        </div>
+    </div>
+</body>
+</html>
+

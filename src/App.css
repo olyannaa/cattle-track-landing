@@ -1,0 +1,180 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Cattle-Track Custom Color Variables */
+:root {
+  /* Cattle-Track Brand Colors */
+  --ct-primary: #ff4218;
+  --ct-volcano: #ffd8bf;
+  --ct-volcano-accent: #fa541c;
+  --ct-secondary: rgba(0, 0, 0, .45);
+  --ct-neutral: #f0f0f0;
+  --ct-global-bg: #ffffff;
+  --ct-grey-bg: #f5f5f5;
+  --ct-grey-border: #d9d9d9;
+  --ct-block-shadow: 0px 2px 8px 0px rgba(0, 0, 0, .2);
+  --ct-base-border-radius: 8px;
+  --ct-spacing-xs: 4px;
+  --ct-spacing-s: 8px;
+  --ct-spacing-m: 12px;
+  --ct-spacing-l: 16px;
+  --ct-spacing-2l: 20px;
+  --ct-spacing-xl: 24px;
+  --ct-max-input-width: 432px;
+}
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  body {
+    @apply bg-white text-gray-900;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+  }
+}
+
+/* Cattle-Track Custom Utility Classes */
+.ct-primary-bg {
+  background-color: var(--ct-primary);
+}
+
+.ct-primary-text {
+  color: var(--ct-primary);
+}
+
+.ct-volcano-bg {
+  background-color: var(--ct-volcano);
+}
+
+.ct-volcano-accent-bg {
+  background-color: var(--ct-volcano-accent);
+}
+
+.ct-secondary-text {
+  color: var(--ct-secondary);
+}
+
+.ct-grey-bg {
+  background-color: var(--ct-grey-bg);
+}
+
+.ct-shadow {
+  box-shadow: var(--ct-block-shadow);
+}
+
+.ct-border-radius {
+  border-radius: var(--ct-base-border-radius);
+}
+
+/* Animation Classes */
+.fade-in-up {
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 8px 24px 0px rgba(0, 0, 0, .15);
+}
+
+/* Feature Card Styles */
+.feature-card {
+  background: var(--ct-global-bg);
+  border: 1px solid var(--ct-grey-border);
+  border-radius: var(--ct-base-border-radius);
+  box-shadow: var(--ct-block-shadow);
+  transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 4px 16px 0px rgba(0, 0, 0, .15);
+}
+
+/* Button Styles */
+.ct-btn-primary {
+  background-color: var(--ct-primary);
+  color: white;
+  border-radius: var(--ct-base-border-radius);
+  padding: var(--ct-spacing-m) var(--ct-spacing-xl);
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.ct-btn-primary:hover {
+  background-color: var(--ct-volcano-accent);
+  transform: translateY(-1px);
+  box-shadow: 0px 4px 12px 0px rgba(255, 66, 24, .3);
+}
+
+.ct-btn-secondary {
+  background-color: transparent;
+  color: var(--ct-primary);
+  border: 2px solid var(--ct-primary);
+  border-radius: var(--ct-base-border-radius);
+  padding: var(--ct-spacing-m) var(--ct-spacing-xl);
+  font-weight: 500;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.ct-btn-secondary:hover {
+  background-color: var(--ct-primary);
+  color: white;
+  transform: translateY(-1px);
+}.instructions-page .feature-card,
+.instructions-page [data-slot='card'] {
+  padding: 1.5rem;
+}
+
+.instructions-page [data-slot='card-header'],
+.instructions-page [data-slot='card-content'] {
+  padding: 0;
+}
+
+.instructions-page .image-placeholder,
+.about-page .image-placeholder {
+  background-color: #f2f3f5;
+  border-radius: inherit;
+  width: 100%;
+  height: 100%;
+  min-height: 240px;
+}
+
+.about-page h1 {
+  margin-bottom: 3rem;
+}
+
+.about-page h2,
+.instructions-page h2 {
+  margin-bottom: 1.5rem;
+}
+
+.about-page p,
+.instructions-page p {
+  margin-bottom: 1.25rem;
+  line-height: 1.7;
+}
+
+.about-page .feature-card,
+.about-page [data-slot='card'] {
+  padding: 1.5rem;
+}
